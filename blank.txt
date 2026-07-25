@@ -1,0 +1,2 @@
+This page captures the polling log that triggered this build.
+
